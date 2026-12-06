@@ -4,16 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nguyen Kim Hieu</title>
-    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
     <link rel="icon" type="image/x-icon" href="img/favicon.ico">
 </head>
+<style>
+/*   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+*/
+/* body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+} */
+
+/* main {
+  margin-top: auto;  Hoặc dùng margin-top: auto ở footer 
+} */
+
+main {
+    min-height: 100vh;
+
+}
+table {
+    text-align: left;
+    border-collapse: collapse;
+}
+table td,th{
+    border: 1px solid black;
+    padding: 5px;
+}
+footer {
+  margin-top: auto;
+}
+</style>
 <body>
     <!--CTRL + U to view source-->
     <header>
 
         <h3><img src="img/882008637_1644639107219289_3503674399656867837_n.jpg" alt="nguyenkimhieu" title="nguyenkimhieu" width="40" height="40">Welcome</h3>
         <q>without fear, there is no bravery</q>
-
     </header>
     <hr>
     <nav>
@@ -24,9 +56,13 @@
         <a href="roadmap.html" title="roadmap">Roadmap</a>
         &nbsp;|&nbsp;
         <a href="about.html" title="about">About</a>
+        &nbsp;|&nbsp;
+        <input type="search" name="search" placeholder="Search..." title="search">
+        <button type="submit" title="search">Search</button>
+
     </nav>
     <hr>
-    <body>
+    <main>
         <p title="introduce">My name is <em>Hieu Nguyenkim</em>, I was born in <mark>2003</mark>. I live in Bac Ninh city, <strong>Vietnam</strong>.<br>
         I love discovering computer and internet...   <small>I'm single.</small><br>
         </p>
@@ -81,9 +117,9 @@
                 <td>Linux</td>
             </tr>
         </table>
-    </body>
-	<hr>
-	<footer>
+    </main>
+    <hr>
+    <footer>
 		<address>
             <abbr title="nguyenkimhieu">nkh</abbr>
             <sub>nkh</sub> <sup>nkh</sup><br>
@@ -98,4 +134,8 @@
         </address>
 	</footer>
 </body>
+<script>
+    // Example JavaScript code
+    console.log("Welcome to my website!");
+</script>
 </html>
